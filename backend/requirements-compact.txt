@@ -1,0 +1,5 @@
+-r requirements.txt
+faiss-cpu==1.14.2
+numpy==2.4.6
+onnxruntime==1.24.4
+tokenizers==0.22.2

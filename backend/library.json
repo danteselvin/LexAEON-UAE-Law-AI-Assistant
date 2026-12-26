@@ -1,0 +1,54 @@
+[
+  {
+    "article": 9, "page": 9, "title": "Probation period",
+    "topics": [["probation"]],
+    "content": "Probation can last up to six months from the start of work. The same employer may only put a worker on probation once. If employment continues, this period counts towards service."
+  },
+  {
+    "article": 9, "page": 9, "title": "Employer notice period during probation",
+    "topics": [["probation"], ["notice", "termination"]],
+    "content": "During probation, an employer terminating employment must give the worker at least 14 days’ written notice. This rule covers termination by the employer."
+  },
+  {
+    "article": 17, "page": 15, "title": "Working hours",
+    "topics": [["hour"]],
+    "quote": "eight (8) hours per day or forty-eight (48) hours per week",
+    "content": "The normal working hours limit is 8 hours per day or 48 hours per week. The Cabinet may vary daily hours for certain sectors or categories of workers."
+  },
+  {
+    "article": 29, "page": 20, "title": "Annual leave",
+    "topics": [["annual"]],
+    "content": "The general minimum for a full year of service is 30 days of annual leave with full pay. Different rules apply to shorter periods of service and part-time work."
+  },
+  {
+    "article": 29, "page": 21, "title": "Annual leave in the first year",
+    "topics": [["annual", "leave"], ["month", "first", "part", "6"]],
+    "content": "For more than six months but less than one year of service, paid annual leave accrues at two days per month. Part-time leave depends on actual hours worked under the applicable rules."
+  },
+  {
+    "article": 31, "page": 23, "title": "Sick leave after probation",
+    "topics": [["sick"]],
+    "content": "After probation, sick leave can total up to 90 days per year, together or separately. The first 15 days are on full pay, the next 30 on half pay and the rest unpaid. Misconduct exclusions apply."
+  },
+  {
+    "article": 31, "page": 23, "title": "Sick leave during probation",
+    "topics": [["sick"], ["probation"]],
+    "content": "During probation, a worker has no entitlement to paid sick leave. The employer may allow unpaid sick leave with a medical report establishing the need."
+  },
+  {
+    "article": 43, "page": 30, "title": "Termination notice period",
+    "topics": [["termination", "notice"]],
+    "quote": "not less than thirty (30) days, and not more than ninety (90) days",
+    "content": "For ordinary termination of an employment contract, the agreed notice period must be between 30 and 90 days. Either party must have a legitimate reason and give written notice to the other party."
+  },
+  {
+    "article": 43, "page": 30, "title": "Pay during the notice period",
+    "topics": [["notice"], ["pay", "working", "during"]],
+    "content": "During the notice period the contract continues and the worker is entitled to full pay based on the last wage received. The worker must work during this period if the employer requests it."
+  },
+  {
+    "article": 51, "page": 34, "title": "End-of-service gratuity",
+    "topics": [["gratuity", "end"]],
+    "content": "Under the standard gratuity rules, a foreign full-time worker qualifies after at least one year of continuous service. The calculation uses 21 days of basic wage per year for the first five years and 30 days per year thereafter. Unpaid absences are excluded from service."
+  }
+]

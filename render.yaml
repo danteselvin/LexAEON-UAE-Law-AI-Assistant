@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: lexaeon-uae-law
+    runtime: python
+    plan: free
+    buildCommand: "python -m pip install --only-binary=:all: -r backend/requirements-compact.txt && python -m backend.download_models"
+    startCommand: python -m uvicorn backend.app:app --workers 1 --host 0.0.0.0 --port $PORT --limit-concurrency 12
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.14"
+      - key: LEX_RETRIEVAL
+        value: compact
+      - key: OMP_NUM_THREADS
+        value: "1"
+      - key: OPENBLAS_NUM_THREADS
+        value: "1"
+      - key: MALLOC_ARENA_MAX
+        value: "2"
+      - key: LEX_UPLOADS
+        value: "false"
+      - key: LEX_OLLAMA
+        value: "false"
